@@ -1,0 +1,5 @@
+{
+  "name": "BetMaster - Sistema de Cierre de Caja",
+  "description": "Una aplicación profesional para la gestión de cierres de caja diarios en centros de apuestas, con soporte multimoneda (Bs/USD) y auditoría inteligente.",
+  "requestFramePermissions": []
+}
